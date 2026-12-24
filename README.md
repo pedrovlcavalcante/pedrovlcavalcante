@@ -1,18 +1,20 @@
-# Pedro Cavalcante  
+# Pedro Cavalcante
 
-Formado em Economia pela Universidade Federal do Ceará, faço análises de dados utilizando Python e Power BI
+Desenvolvedor Python de Fortaleza (CE), com foco em dados, automação e APIs.
 
-O que você encontrará aqui:  
+Construo automações em Python e Streamlit integradas a Notion e ERP — do pedido à NF/DANFE e à expedição.
 
-- Projetos de análise e visualização de dados
-- Projetos de Machine Learning
+O que você encontra aqui:
+- Automação de fluxo de pedidos (scraping → Notion → ERP)
+- Integrações com APIs REST e webhooks
+- Análise e visualização de dados em Python
 
-e outros assuntos relativos a Python e Análise de Dados
+Formação: Economia (UFC) · Inglês avançado
 
 ## Contatos:
 
-**E-mail: pedrovitorl@gmail.com  
-LinkedIn: https://www.linkedin.com/in/pedrovlcavalcante/  
+**E-mail: pedrovitorl@gmail.com
+LinkedIn: https://www.linkedin.com/in/pedrovlcavalcante/
 WhatsApp: (85) 9.9854-2332**
 
 <!--
